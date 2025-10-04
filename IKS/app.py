@@ -91,7 +91,7 @@ def quiz_mode(mcqs):
 # ---------- MAIN APP ----------
 def main():
     st.title("📘 Offline Exam Quiz Maker (All-in-One)")
-    st.write("Upload your `notes.txt` file or paste your notes below. Format each line as `Term: Definition`.")
+    st.write("Upload your .txt file here")
 
     uploaded_file = st.file_uploader("Upload notes.txt", type=["txt"])
     manual_input = st.text_area("Or paste your notes here:")
@@ -179,3 +179,4 @@ def quiz_mode(mcqs):
 
 if __name__ == "__main__":
     main()
+
